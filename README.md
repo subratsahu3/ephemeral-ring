@@ -1,5 +1,8 @@
 # EphemeralRing: Lock-Free SPSC Circular Buffer
 
+**Live Interactive Web App:** [https://subratsahu3.github.io/ephemeral-ring/](https://subratsahu3.github.io/ephemeral-ring/)
+
+
 A high-performance Single-Producer Single-Consumer (SPSC) circular ring buffer implementing branch-free bitwise masking over power-of-two capacity for zero-allocation streaming.
 
 ## Features
