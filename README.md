@@ -1,5 +1,7 @@
 # EphemeralRing: Lock-Free SPSC Circular Buffer
 
+[![CI](https://github.com/subratsahu3/ephemeral-ring/actions/workflows/ci.yml/badge.svg)](https://github.com/subratsahu3/ephemeral-ring/actions/workflows/ci.yml)
+
 **Live Interactive Web App:** [https://subratsahu3.github.io/ephemeral-ring/](https://subratsahu3.github.io/ephemeral-ring/)
 
 
